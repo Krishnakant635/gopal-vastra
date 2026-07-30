@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="top-left">
+
+            🚚 Free Shipping on Orders Above ₹299
+
+        </div>
+
+        <div class="top-right">
+
+            <a href="tel:+919720528856">
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 9720528856
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html" class="brand-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra Logo"
+                    >
+
+                    <div class="brand-text">
+                        <span>Shri Gopal Vastra</span>
+                        <small>Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a
+                        href="index.html">
+
+                        Home
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+
+                        Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html?category=New%20Collection">
+
+                        New Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        About
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+
+                        Contact
+
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a
+                    href="wishlist.html"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="badge wishlist-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a
+                    href="cart.html"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="badge cart-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <div
+                    class="user-menu"
+                    id="userMenu">
+
+                    <!-- Before Login -->
+
+                    <a
+                        href="login.html"
+                        id="loginLink">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                    <!-- After Login -->
+
+                    <div
+                        class="logged-user"
+                        id="loggedUser"
+                        style="display:none;">
+
+                        <a
+                            href="profile.html"
+                            class="profile-link"
+                            aria-label="Profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </a>
+
+                        <button
+                            type="button"
+                            id="logoutBtn">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span>Logout</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= PROFILE PAGE ================= -->
+
+    <main class="profile-page">
+
+        <section class="profile-card">
+
+            <div class="profile-avatar">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+            <div class="profile-heading">
+
+                <h1>My Profile</h1>
+
+                <p>
+                    View and manage your account details.
+                </p>
+
+            </div>
+
+            <div class="profile-details">
+
+                <div class="profile-row">
+
+                    <span>
+
+                        <i class="fa-solid fa-user"></i>
+
+                        Full Name
+
+                    </span>
+
+                    <strong id="profileName">—</strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        Email Address
+
+                    </span>
+
+                    <strong id="profileEmail">—</strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Mobile Number
+
+                    </span>
+
+                    <strong id="profilePhone">—</strong>
+
+                </div>
+
+            </div>
+
+            <div class="profile-actions">
+
+                <a href="products.html" class="profile-btn">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    Continue Shopping
+
+                </a>
+
+                <a href="wishlist.html" class="profile-btn secondary">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    My Wishlist
+
+                </a>
+
+                <a href="orders.html" class="profile-btn secondary">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    My Orders
+
+                </a>
+
+                <button id="profileLogoutBtn" class="danger-btn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+                <a href="edit-profile.html" class="profile-btn">
+
+                    <i class="fa-solid fa-user-pen"></i>
+
+                    Edit Profile
+
+                </a>
+
+                <a href="orders.html" class="profile-btn secondary">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    My Orders
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="auth.js"></script>
+    <script src="profile.js"></script>
+    <script src="toast.js"></script>
+
+</body>
+
+</html>

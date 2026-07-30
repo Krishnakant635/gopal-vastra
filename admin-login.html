@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link rel="stylesheet" href="admin-login.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <main class="admin-login-page">
+
+        <section class="admin-login-card">
+
+            <div class="admin-icon">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+            </div>
+
+            <h1>Admin Login</h1>
+
+            <p>
+                Shri Gopal Vastra Management Panel
+            </p>
+
+            <form id="adminLoginForm">
+
+                <div class="input-group">
+
+                    <label for="adminUsername">
+                        Username
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="adminUsername"
+                            placeholder="Enter admin username"
+                            autocomplete="username"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="adminPassword">
+                        Password
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="adminPassword"
+                            placeholder="Enter admin password"
+                            autocomplete="current-password"
+                            required>
+
+                        <button
+                            type="button"
+                            id="toggleAdminPassword"
+                            class="password-toggle"
+                            aria-label="Show password">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <p id="adminLoginMessage"></p>
+
+                <button
+                    type="submit"
+                    class="admin-login-btn">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+
+                    Login to Dashboard
+
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-home">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Website
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="admin-login.js"></script>
+
+</body>
+
+</html>

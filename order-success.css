@@ -1,0 +1,544 @@
+/* ==============================
+   ORDER SUCCESS PAGE
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==============================
+   PREMIUM COLORS
+============================== */
+
+:root{
+    --primary:#5A321E;
+    --primary-dark:#321A10;
+    --primary-light:#87573B;
+
+    --gold:#C99B3C;
+    --gold-dark:#A97922;
+    --gold-light:#F3D995;
+
+    --cream:#FFF9F0;
+    --cream-dark:#F5E9D8;
+    --soft-bg:#FBF6EF;
+
+    --white:#FFFFFF;
+    --dark:#251B16;
+    --text:#62544D;
+    --muted:#8A7B73;
+    --border:#E9DDCF;
+
+    --success:#2E8B57;
+    --success-bg:#EDF8F1;
+
+    --shadow-sm:0 10px 28px rgba(70,42,25,.08);
+    --shadow-md:0 20px 50px rgba(70,42,25,.16);
+}
+
+
+/* ==============================
+   RESET
+============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    color:var(--dark);
+
+    background:
+        radial-gradient(circle at 12% 15%,rgba(201,155,60,.15),transparent 28%),
+        radial-gradient(circle at 88% 88%,rgba(90,50,30,.10),transparent 30%),
+        linear-gradient(135deg,var(--cream),var(--soft-bg));
+
+}
+
+
+/* ==============================
+   PAGE
+============================== */
+
+.success-page{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px 20px;
+
+}
+
+
+/* ==============================
+   CARD
+============================== */
+
+.success-card{
+
+    position:relative;
+
+    width:100%;
+    max-width:760px;
+
+    padding:45px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.95);
+
+    border:1px solid rgba(201,155,60,.25);
+    border-radius:24px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.success-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-80px;
+    right:-80px;
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(201,155,60,.08);
+
+}
+
+.success-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    bottom:0;
+
+    width:75%;
+    height:3px;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        var(--primary),
+        transparent
+    );
+
+    transform:translateX(-50%);
+
+}
+
+
+/* ==============================
+   SUCCESS ICON
+============================== */
+
+.success-icon{
+
+    width:100px;
+    height:100px;
+
+    margin:0 auto 25px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:var(--success-bg);
+
+    color:var(--success);
+
+    font-size:46px;
+
+    box-shadow:
+        0 12px 25px rgba(46,139,87,.18),
+        inset 0 0 0 8px rgba(255,255,255,.55);
+
+    animation:successPop .55s ease;
+
+}
+
+@keyframes successPop{
+
+    from{
+        opacity:0;
+        transform:scale(.4);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+/* ==============================
+   TITLE
+============================== */
+
+.success-card h1{
+
+    margin-bottom:15px;
+
+    color:var(--primary);
+
+    font-family:"Playfair Display",serif;
+
+    font-size:40px;
+
+}
+
+.success-message{
+
+    max-width:560px;
+
+    margin:0 auto 32px;
+
+    color:var(--text);
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+
+/* ==============================
+   ORDER DETAILS
+============================== */
+
+.order-details{
+
+    margin-bottom:28px;
+
+    overflow:hidden;
+
+    border:1px solid var(--border);
+    border-radius:16px;
+
+    background:var(--white);
+
+}
+
+.detail-row{
+
+    display:flex;
+    justify-content:space-between;
+
+    gap:20px;
+
+    padding:16px 20px;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.detail-row:last-child{
+    border-bottom:none;
+}
+
+.detail-row span{
+
+    color:var(--muted);
+
+}
+
+.detail-row strong{
+
+    color:var(--primary);
+
+}
+
+.total-row{
+
+    background:var(--cream);
+
+    color:var(--gold-dark);
+
+    font-size:18px;
+    font-weight:700;
+
+}
+
+
+/* ==============================
+   PRODUCTS
+============================== */
+
+.success-items{
+
+    margin-bottom:28px;
+
+    text-align:left;
+
+}
+
+.success-item{
+
+    display:grid;
+
+    grid-template-columns:65px 1fr auto;
+
+    gap:14px;
+
+    align-items:center;
+
+    padding:14px 0;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.success-item:last-child{
+    border-bottom:none;
+}
+
+.success-item img{
+
+    width:65px;
+    height:65px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    border:1px solid rgba(201,155,60,.25);
+
+    background:var(--cream);
+
+}
+
+.success-item h4{
+
+    margin-bottom:5px;
+
+    color:var(--primary);
+
+    font-size:15px;
+
+}
+
+.success-item p{
+
+    color:var(--muted);
+
+    font-size:13px;
+
+}
+
+.success-item-total{
+
+    color:var(--dark);
+
+    font-weight:700;
+
+    white-space:nowrap;
+
+}
+
+
+/* ==============================
+   WHATSAPP NOTE
+============================== */
+
+.whatsapp-note{
+
+    padding:15px;
+
+    border:1px solid rgba(46,139,87,.15);
+    border-radius:12px;
+
+    background:var(--success-bg);
+
+    color:var(--success);
+
+    line-height:1.7;
+
+    font-size:14px;
+
+}
+
+.whatsapp-note i{
+
+    margin-right:8px;
+
+    color:#25D366;
+
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.success-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:32px;
+
+    flex-wrap:wrap;
+
+}
+
+.success-buttons a{
+
+    min-width:185px;
+
+    padding:14px 24px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:28px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:
+        transform .3s,
+        box-shadow .3s,
+        background .3s;
+
+}
+
+.continue-btn{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-dark)
+        );
+
+    color:#fff;
+
+    box-shadow:0 10px 24px rgba(70,42,25,.22);
+
+}
+
+.home-btn{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold),
+            var(--gold-dark)
+        );
+
+    color:#fff;
+
+    box-shadow:0 10px 24px rgba(169,121,34,.20);
+
+}
+
+.success-buttons a:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.continue-btn:hover{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold),
+            var(--gold-dark)
+        );
+
+}
+
+.home-btn:hover{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-dark)
+        );
+
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media(max-width:600px){
+
+    .success-card{
+
+        padding:32px 18px;
+
+    }
+
+    .success-card h1{
+
+        font-size:31px;
+
+    }
+
+    .detail-row{
+
+        flex-direction:column;
+
+        gap:6px;
+
+    }
+
+    .success-item{
+
+        grid-template-columns:52px 1fr;
+
+        gap:10px;
+
+    }
+
+    .success-item img{
+
+        width:52px;
+        height:52px;
+
+    }
+
+    .success-item-total{
+
+        grid-column:2;
+
+    }
+
+    .success-buttons a{
+
+        width:100%;
+
+    }
+
+}

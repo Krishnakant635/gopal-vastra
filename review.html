@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="toast.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="review.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="top-left">
+            🚚 Free Shipping on Orders Above ₹299
+        </div>
+
+        <div class="top-right">
+
+            <a href="tel:+919720528856">
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 9720528856
+
+            </a>
+
+            <a href="mailto:support@shrigopalvastra.com">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                support@shrigopalvastra.com
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html" class="brand-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra Logo"
+                    >
+
+                    <div class="brand-text">
+                        <span>Shri Gopal Vastra</span>
+                        <small>Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a
+                        href="index.html">
+
+                        Home
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+
+                        Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html?category=New%20Collection">
+
+                        New Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        About
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+
+                        Contact
+
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a
+                    href="wishlist.html"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="badge wishlist-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a
+                    href="cart.html"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="badge cart-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <div
+                    class="user-menu"
+                    id="userMenu">
+
+                    <!-- Before Login -->
+
+                    <a
+                        href="login.html"
+                        id="loginLink">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                    <!-- After Login -->
+
+                    <div
+                        class="logged-user"
+                        id="loggedUser"
+                        style="display:none;">
+
+                        <a
+                            href="profile.html"
+                            class="profile-link"
+                            aria-label="Profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </a>
+
+                        <button
+                            type="button"
+                            id="logoutBtn">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span>Logout</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= PRODUCT PAGE ================= -->
+
+    <main class="simple-product-page">
+
+        <div class="simple-product-container">
+
+            <!-- Product gallery -->
+
+            <section class="simple-product-gallery">
+
+                <div
+                    class="simple-thumbnails"
+                    id="productThumbnails">
+
+                    <!-- JavaScript thumbnails load karega -->
+
+                </div>
+
+                <div class="simple-main-image">
+
+                    <button
+                        type="button"
+                        class="simple-wishlist-btn wishlist-btn"
+                        aria-label="Add to wishlist">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                    <img
+                        id="mainImage"
+                        src="images/product/multi.jpeg"
+                        alt="Shri Laddu Gopal Ji Dress">
+
+                </div>
+
+            </section>
+
+
+            <!-- Product information -->
+
+            <section class="simple-product-info">
+
+                <span
+                    class="simple-category"
+                    id="productCategory">
+
+                    Festival Collection
+
+                </span>
+
+                <h1 id="productName">
+                    Royal Festival Dress
+                </h1>
+
+                <div class="simple-rating">
+
+                    <span id="productRatingStars">
+                        ⭐⭐⭐⭐⭐
+                    </span>
+
+                    <span id="reviewCount">
+                        (0 Reviews)
+                    </span>
+
+                </div>
+
+                <div class="simple-price-row">
+
+                    <span
+                        class="simple-new-price"
+                        id="productPrice">
+
+                        ₹699
+
+                    </span>
+
+                    <span
+                        class="simple-old-price"
+                        id="oldProductPrice">
+
+                        ₹999
+
+                    </span>
+
+                    <span
+                        class="simple-discount"
+                        id="productDiscount">
+
+                        30% OFF
+
+                    </span>
+
+                </div>
+
+                <p class="simple-stock">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    In Stock — Ready to Dispatch
+
+                </p>
+
+                <p
+                    class="simple-description"
+                    id="productDescription">
+
+                    Premium handmade dress prepared with
+                    devotion for Shri Laddu Gopal Ji.
+
+                </p>
+
+
+                <!-- Size -->
+
+                <div class="simple-option">
+
+                    <h3>Select Size</h3>
+
+                    <div
+                        class="size-options"
+                        id="sizeOptions">
+
+                        <button
+                            type="button"
+                            class="size-btn active"
+                            data-size="0">
+
+                            0
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="size-btn"
+                            data-size="1">
+
+                            1
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="size-btn"
+                            data-size="2">
+
+                            2
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="size-btn"
+                            data-size="3">
+
+                            3
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="size-btn"
+                            data-size="4">
+
+                            4
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quantity -->
+
+                <div class="simple-option">
+
+                    <h3>Quantity</h3>
+
+                    <div class="simple-quantity">
+
+                        <button
+                            type="button"
+                            id="minus">
+
+                            −
+
+                        </button>
+
+                        <input
+                            type="number"
+                            id="qty"
+                            value="1"
+                            min="1"
+                            readonly>
+
+                        <button
+                            type="button"
+                            id="plus">
+
+                            +
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Action buttons -->
+
+                <div class="simple-actions">
+
+                    <button
+                        type="button"
+                        id="addCart"
+                        class="simple-cart-btn">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add To Cart
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="buyNow"
+                        class="simple-buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+                <a
+                    id="whatsappOrderBtn"
+                    href="https://wa.me/919720528856"
+                    target="_blank"
+                    class="simple-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Order on WhatsApp
+
+                </a>
+
+
+                <!-- Delivery information -->
+
+                <div class="simple-delivery-info">
+
+                    <p>
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        1-day delivery in Mathura and Vrindavan
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-box"></i>
+
+                        Dispatch within 24 hours
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Easy support for returns and exchanges
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Need help?
+
+                        <a href="tel:+919720528856">
+                            +91 9720528856
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= PRODUCT TABS ================= -->
+
+    <section class="simple-product-tabs">
+
+        <div class="simple-tabs">
+
+            <button
+                type="button"
+                class="tab-btn active"
+                data-tab="description">
+
+                Description
+
+            </button>
+
+            <button
+                type="button"
+                class="tab-btn"
+                data-tab="specification">
+
+                Specifications
+
+            </button>
+
+            <button
+                type="button"
+                class="tab-btn"
+                data-tab="shipping">
+
+                Shipping
+
+            </button>
+
+        </div>
+
+
+        <div
+            class="tab-content active"
+            id="description">
+
+            <h2>Product Description</h2>
+
+            <p id="fullProductDescription">
+
+                This premium handmade dress is specially
+                prepared for Shri Laddu Gopal Ji with
+                quality fabric and beautiful finishing.
+
+            </p>
+
+            <ul>
+
+                <li>Premium-quality fabric</li>
+
+                <li>Comfortable and lightweight</li>
+
+                <li>Beautiful handmade finishing</li>
+
+                <li>Suitable for daily seva and festivals</li>
+
+                <li>Gentle hand wash recommended</li>
+
+            </ul>
+
+        </div>
+
+
+        <div
+            class="tab-content"
+            id="specification">
+
+            <h2>Specifications</h2>
+
+            <div class="simple-specifications">
+
+                <div>
+                    <strong>Brand</strong>
+                    <span>Shri Gopal Vastra</span>
+                </div>
+
+                <div>
+                    <strong>Material</strong>
+                    <span>Premium Fabric</span>
+                </div>
+
+                <div>
+                    <strong>Suitable For</strong>
+                    <span>Shri Laddu Gopal Ji</span>
+                </div>
+
+                <div>
+                    <strong>Occasion</strong>
+                    <span>Daily Seva and Festivals</span>
+                </div>
+
+                <div>
+                    <strong>Wash Care</strong>
+                    <span>Gentle Hand Wash</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="tab-content"
+            id="shipping">
+
+            <h2>Shipping and Support</h2>
+
+            <ul>
+
+                <li>
+                    Free shipping on orders above ₹999
+                </li>
+
+                <li>
+                    Dispatch within 24 hours
+                </li>
+
+                <li>
+                    1-day delivery in Mathura and Vrindavan
+                </li>
+
+                <li>
+                    Other locations: 3–7 working days
+                </li>
+
+                <li>
+                    WhatsApp and call support available
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CUSTOMER REVIEWS ================= -->
+
+    <section class="simple-reviews-section">
+
+        <div class="simple-section-heading">
+
+            <h2>Customer Reviews</h2>
+
+            <p>
+                See what our devotees are saying.
+            </p>
+
+        </div>
+
+        <div id="reviewsContainer"></div>
+
+        <form
+            id="reviewForm"
+            class="simple-review-form">
+
+            <h3>Write a Review</h3>
+
+            <input
+                type="text"
+                id="reviewName"
+                placeholder="Your name"
+                required>
+
+            <select
+                id="reviewRating"
+                required>
+
+                <option value="5">
+                    ⭐⭐⭐⭐⭐ Excellent
+                </option>
+
+                <option value="4">
+                    ⭐⭐⭐⭐ Very Good
+                </option>
+
+                <option value="3">
+                    ⭐⭐⭐ Good
+                </option>
+
+                <option value="2">
+                    ⭐⭐ Fair
+                </option>
+
+                <option value="1">
+                    ⭐ Poor
+                </option>
+
+            </select>
+
+            <textarea
+                id="reviewText"
+                rows="4"
+                placeholder="Write your review..."
+                required></textarea>
+
+            <button type="submit">
+
+                Submit Review
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= RELATED PRODUCTS ================= -->
+
+    <section class="simple-related-section">
+
+        <div class="simple-section-heading">
+
+            <h2>You May Also Like</h2>
+
+            <p>
+                More beautiful dresses for Shri Laddu Gopal Ji.
+            </p>
+
+        </div>
+
+        <div
+            class="related-grid"
+            id="relatedProducts">
+
+            <!-- JavaScript products load karega -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div id="lightbox">
+
+        <button
+            type="button"
+            id="closeLightbox"
+            aria-label="Close image">
+
+            &times;
+
+        </button>
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt="Product image">
+
+    </div>
+
+
+    <!-- =====================================
+         PREMIUM FOOTER
+    ====================================== -->
+
+    <footer class="premium-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra"
+                    >
+
+                    <div>
+                        <span>Shri Gopal Vastra</span>
+                        <small> Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+                <p>
+
+                    Premium handmade dresses and divine shringar
+                    products for Shri Laddu Gopal Ji, prepared with
+                    devotion, quality and care.
+
+                </p>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="#"
+                        aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                    <a
+                        href="https://wa.me/919720528856"
+                        target="_blank"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Collection</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Collections</h3>
+
+                <ul>
+
+                    <li>
+
+                        <a href="products.html?category=Festival">
+
+                            Festival Wear
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Daily%20Wear">
+
+                            Daily Wear
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Designer">
+
+                            Designer Collection
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Accessories">
+
+                            Accessories
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="tel:+919720528856">
+
+                        +91 9720528856
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:support@shrigopalvastra.com">
+
+                        support@shrigopalvastra.com
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Mathura, Uttar Pradesh
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    1 Day Delivery in Mathura & Vrindavan
+
+                </p>
+
+                <a
+                    href="https://wa.me/919720528856"
+                    target="_blank"
+                    class="footer-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Order on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Shri Gopal Vastra. All Rights Reserved.
+
+            </p>
+
+            <span>
+
+                Designed with ❤️ for Devotees
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a
+        href="https://wa.me/919720528856"
+        class="whatsapp-float"
+        target="_blank"
+        aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <div id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+    <script src="review.js"></script>
+
+</body>
+
+</html>

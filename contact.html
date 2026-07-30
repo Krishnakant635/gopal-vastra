@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <!-- Google Font -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- CSS Files -->
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="toast.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="top-left">
+
+            🚚 Free Shipping on Orders Above ₹299
+
+        </div>
+
+        <div class="top-right">
+
+            <a href="tel:+919720528856">
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 9720528856
+
+            </a>
+
+            <a href="mailto:support@shrigopalvastra.com">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                support@shrigopalvastra.com
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html" class="brand-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra Logo"
+                    >
+
+                    <div class="brand-text">
+                        <span>Shri Gopal Vastra</span>
+                        <small>Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a
+                        href="index.html">
+
+                        Home
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+
+                        Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html?category=New%20Collection">
+
+                        New Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        About
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+
+                        Contact
+
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a
+                    href="wishlist.html"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="badge wishlist-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a
+                    href="cart.html"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="badge cart-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <div
+                    class="user-menu"
+                    id="userMenu">
+
+                    <!-- Before Login -->
+
+                    <a
+                        href="login.html"
+                        id="loginLink">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                    <!-- After Login -->
+
+                    <div
+                        class="logged-user"
+                        id="loggedUser"
+                        style="display:none;">
+
+                        <a
+                            href="profile.html"
+                            class="profile-link"
+                            aria-label="Profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </a>
+
+                        <button
+                            type="button"
+                            id="logoutBtn">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span>Logout</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= CONTACT HERO ================= -->
+
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+
+            <span class="contact-label">
+
+                We Are Here To Help
+
+            </span>
+
+            <h1>
+
+                Contact
+
+                <span>Shri Gopal Vastra</span>
+
+            </h1>
+
+            <p>
+
+                Product size, delivery, order or collection se related
+                kisi bhi information ke liye humse contact karein.
+
+            </p>
+
+            <div class="contact-hero-buttons">
+
+                <a
+                    href="https://wa.me/919720528856"
+                    target="_blank"
+                    class="contact-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    WhatsApp Us
+
+                </a>
+
+                <a
+                    href="tel:+919720528856"
+                    class="contact-call-btn">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Call Now
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-hero-image">
+
+            <div class="contact-image-circle"></div>
+
+            <img
+                src="images/hero/yellow.jpeg"
+                alt="Shri Laddu Gopal Ji Dress">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT CARDS ================= -->
+
+    <section class="contact-cards-section">
+
+        <div class="contact-card">
+
+            <div class="contact-card-icon">
+
+                <i class="fa-solid fa-phone"></i>
+
+            </div>
+
+            <h3>Call Us</h3>
+
+            <p>
+
+                Product aur order assistance ke liye call karein.
+
+            </p>
+
+            <a href="tel:+919720528856">
+
+                +91 9720528856
+
+            </a>
+
+        </div>
+
+        <div class="contact-card">
+
+            <div class="contact-card-icon">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+
+                Quick product enquiry aur order support.
+
+            </p>
+
+            <a
+                href="https://wa.me/919720528856"
+                target="_blank">
+
+                Chat on WhatsApp
+
+            </a>
+
+        </div>
+
+        <div class="contact-card">
+
+            <div class="contact-card-icon">
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </div>
+
+            <h3>Email Us</h3>
+
+            <p>
+
+                Detailed enquiry ke liye email bhejein.
+
+            </p>
+
+            <a href="mailto:support@shrigopalvastra.com">
+
+                support@shrigopalvastra.com
+
+            </a>
+
+        </div>
+
+        <div class="contact-card">
+
+            <div class="contact-card-icon">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+            </div>
+
+            <h3>Our Location</h3>
+
+            <p>
+
+                Shri Krishna Janmabhoomi ki pavitra nagri.
+
+            </p>
+
+            <span>
+
+                Mathura, Uttar Pradesh
+
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT FORM ================= -->
+
+    <section class="contact-main-section">
+
+        <div class="contact-form-area">
+
+            <span class="contact-small-title">
+
+                Send Us A Message
+
+            </span>
+
+            <h2>
+
+                How Can We Help You?
+
+            </h2>
+
+            <p class="contact-form-description">
+
+                Neeche form fill karein. Submit karne par aapka message
+                directly WhatsApp par open ho jayega.
+
+            </p>
+
+            <form id="contactForm">
+
+                <div class="contact-form-row">
+
+                    <div class="contact-form-group">
+
+                        <label for="contactName">
+
+                            Full Name *
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+                    <div class="contact-form-group">
+
+                        <label for="contactPhone">
+
+                            Mobile Number *
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="contactPhone"
+                            placeholder="10-digit mobile number"
+                            maxlength="10"
+                            inputmode="numeric"
+                            autocomplete="tel"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-form-row">
+
+                    <div class="contact-form-group">
+
+                        <label for="contactEmail">
+
+                            Email Address
+
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            placeholder="Enter your email"
+                            autocomplete="email">
+
+                    </div>
+
+                    <div class="contact-form-group">
+
+                        <label for="contactSubject">
+
+                            Subject *
+
+                        </label>
+
+                        <select
+                            id="contactSubject"
+                            required>
+
+                            <option value="">
+
+                                Select enquiry type
+
+                            </option>
+
+                            <option value="Product Enquiry">
+
+                                Product Enquiry
+
+                            </option>
+
+                            <option value="Size Information">
+
+                                Size Information
+
+                            </option>
+
+                            <option value="Order Support">
+
+                                Order Support
+
+                            </option>
+
+                            <option value="Delivery Information">
+
+                                Delivery Information
+
+                            </option>
+
+                            <option value="Return or Exchange">
+
+                                Return or Exchange
+
+                            </option>
+
+                            <option value="Other Enquiry">
+
+                                Other Enquiry
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-form-group">
+
+                    <label for="contactMessage">
+
+                        Your Message *
+
+                    </label>
+
+                    <textarea
+                        id="contactMessage"
+                        rows="6"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="contact-submit-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Send Message on WhatsApp
+
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Contact Information -->
+
+        <aside class="contact-info-area">
+
+            <div class="contact-info-box">
+
+                <span class="contact-small-title">
+
+                    Customer Support
+
+                </span>
+
+                <h2>
+
+                    Let's Stay Connected
+
+                </h2>
+
+                <p>
+
+                    Shri Gopal Vastra par hum aapko product selection,
+                    size information aur ordering me complete support dete hain.
+
+                </p>
+
+                <div class="contact-info-list">
+
+                    <div>
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <span>
+
+                            <strong>Business Hours</strong>
+
+                            Monday to Sunday<br>
+                            9:00 AM – 8:00 PM
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <span>
+
+                            <strong>Fast Delivery</strong>
+
+                            1-day delivery in Mathura and Vrindavan
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-headset"></i>
+
+                        <span>
+
+                            <strong>Quick Support</strong>
+
+                            WhatsApp and call assistance available
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-hands-praying"></i>
+
+                        <span>
+
+                            <strong>Made With Devotion</strong>
+
+                            Quality products selected with care
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-social-links">
+
+                    <a
+                        href="#"
+                        aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                    <a
+                        href="https://wa.me/919720528856"
+                        target="_blank"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </section>
+
+
+    <!-- ================= LOCATION SECTION ================= -->
+
+    <section class="contact-location-section">
+
+        <div class="contact-location-content">
+
+            <span class="contact-small-title">
+
+                Our Location
+
+            </span>
+
+            <h2>
+
+                Serving Devotees From Mathura
+
+            </h2>
+
+            <p>
+
+                Shri Gopal Vastra Mathura se premium Laddu Gopal Ji
+                dresses aur divine shringar products provide karta hai.
+
+            </p>
+
+            <a
+                href="https://www.google.com/maps/search/Mathura+Uttar+Pradesh"
+                target="_blank"
+                class="location-btn">
+
+                <i class="fa-solid fa-location-arrow"></i>
+
+                Open in Google Maps
+
+            </a>
+
+        </div>
+
+        <div class="contact-location-visual">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Mathura, Uttar Pradesh</h3>
+
+            <p>
+
+                1-day delivery available in Mathura and Vrindavan.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="premium-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra"
+                    >
+
+                    <div>
+                        <span>Shri Gopal Vastra</span>
+                        <small> Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+                <p>
+
+                    Premium handmade dresses and divine shringar
+                    products for Shri Laddu Gopal Ji.
+
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                    <a
+                        href="https://wa.me/919720528856"
+                        target="_blank"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Collection</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Collections</h3>
+
+                <ul>
+
+                    <li>
+
+                        <a href="products.html?category=Festival">
+
+                            Festival Wear
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Daily%20Wear">
+
+                            Daily Wear
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Designer">
+
+                            Designer Collection
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html?category=Accessories">
+
+                            Accessories
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +91 9720528856
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Mathura, Uttar Pradesh
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    1 Day Delivery in Mathura & Vrindavan
+
+                </p>
+
+                <a
+                    href="https://wa.me/919720528856"
+                    target="_blank"
+                    class="footer-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Order on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Shri Gopal Vastra. All Rights Reserved.
+
+            </p>
+
+            <span>
+
+                Designed with ❤️ for Devotees
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a
+        href="https://wa.me/919720528856"
+        class="whatsapp-float"
+        target="_blank"
+        aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+<div id="contactToast"></div>
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+<script src="contact.js"></script>
+
+</body>
+
+</html>

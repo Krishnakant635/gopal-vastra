@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link rel="stylesheet" href="toast.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+
+        <div class="top-left">
+            🚚 Free Shipping on Orders Above ₹299
+        </div>
+
+        <div class="top-right">
+
+            <a href="tel:+919720528856">
+                <i class="fa-solid fa-phone"></i>
+                +91 9720528856
+            </a>
+
+            <a href="mailto:support@shrigopalvastra.com">
+                <i class="fa-solid fa-envelope"></i>
+                support@shrigopalvastra.com
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html" class="brand-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra Logo"
+                    >
+
+                    <div class="brand-text">
+                        <span>Shri Gopal Vastra</span>
+                        <small>Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a
+                        href="index.html">
+
+                        Home
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+
+                        Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html?category=New%20Collection">
+
+                        New Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        About
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+
+                        Contact
+
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a
+                    href="wishlist.html"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="badge wishlist-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a
+                    href="cart.html"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="badge cart-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <div
+                    class="user-menu"
+                    id="userMenu">
+
+                    <!-- Before Login -->
+
+                    <a
+                        href="login.html"
+                        id="loginLink">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                    <!-- After Login -->
+
+                    <div
+                        class="logged-user"
+                        id="loggedUser"
+                        style="display:none;">
+
+                        <a
+                            href="profile.html"
+                            class="profile-link"
+                            aria-label="Profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </a>
+
+                        <button
+                            type="button"
+                            id="logoutBtn">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span>Logout</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="checkout-page">
+
+        <div class="section-title">
+
+            <span>Secure Checkout</span>
+
+            <h1>Checkout</h1>
+
+            <p>Complete your delivery information and confirm your order.</p>
+
+        </div>
+
+        <div class="checkout-container">
+
+            <section class="billing-section">
+
+                <h2>Billing Details</h2>
+
+                <form id="checkoutForm" novalidate>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="customerName">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="customerName"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="customerPhone">Mobile Number *</label>
+
+                            <input
+                                type="tel"
+                                id="customerPhone"
+                                placeholder="10-digit mobile number"
+                                maxlength="10"
+                                inputmode="numeric"
+                                autocomplete="tel"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customerEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            placeholder="Enter your email address"
+                            autocomplete="email">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customerAddress">Complete Address *</label>
+
+                        <textarea
+                            id="customerAddress"
+                            rows="4"
+                            placeholder="House number, street and locality"
+                            autocomplete="street-address"
+                            required></textarea>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="customerCity">City *</label>
+
+                            <input
+                                type="text"
+                                id="customerCity"
+                                placeholder="Enter city"
+                                autocomplete="address-level2"
+                                required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="customerState">State *</label>
+
+                            <input
+                                type="text"
+                                id="customerState"
+                                placeholder="Enter state"
+                                autocomplete="address-level1"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="customerPincode">PIN Code *</label>
+
+                            <input
+                                type="text"
+                                id="customerPincode"
+                                placeholder="6-digit PIN code"
+                                maxlength="6"
+                                inputmode="numeric"
+                                autocomplete="postal-code"
+                                required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="paymentMethod">Payment Method *</label>
+
+                            <select id="paymentMethod" required>
+
+                                <option value="">Select payment method</option>
+                                <option value="Cash on Delivery">Cash on Delivery</option>
+                                <option value="UPI">UPI</option>
+                                <option value="Bank Transfer">Bank Transfer</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="orderNote">Order Note</label>
+
+                        <textarea
+                            id="orderNote"
+                            rows="3"
+                            placeholder="Any special instructions?"></textarea>
+
+                    </div>
+
+                    <button type="submit" class="place-order-btn">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        Confirm & Place Order
+
+                    </button>
+
+                </form>
+
+            </section>
+
+            <aside class="checkout-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkoutItems"></div>
+
+                <div class="checkout-summary-row">
+                    <span>Subtotal</span>
+                    <span id="checkoutSubtotal">₹0</span>
+                </div>
+
+                <div class="checkout-summary-row">
+                    <span>GST (18%)</span>
+                    <span id="checkoutGst">₹0</span>
+                </div>
+
+                <div class="checkout-summary-row">
+                    <span>Shipping</span>
+                    <span id="checkoutShipping">FREE</span>
+                </div>
+
+                <hr>
+
+                <div class="checkout-summary-row grand-total">
+                    <span>Grand Total</span>
+                    <span id="checkoutGrandTotal">₹0</span>
+                </div>
+
+                <p class="secure-message">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    Your information is safe and secure.
+
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <div id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="auth.js"></script>
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Our Collection | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="toast.css">
+
+</head>
+
+<body>
+
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="top-left">
+            🚚 Free Shipping on Orders Above ₹299
+        </div>
+
+        <div class="top-right">
+
+            <a href="tel:+919720528856">
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 9720528856
+
+            </a>
+
+            <a href="mailto:support@shrigopalvastra.com">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                support@shrigopalvastra.com
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html" class="brand-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra Logo"
+                    >
+
+                    <div class="brand-text">
+                        <span>Shri Gopal Vastra</span>
+                        <small>Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a
+                        href="index.html">
+
+                        Home
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+
+                        Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html?category=New%20Collection">
+
+                        New Collection
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        About
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+
+                        Contact
+
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a
+                    href="wishlist.html"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="badge wishlist-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a
+                    href="cart.html"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="badge cart-count">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <div
+                    class="user-menu"
+                    id="userMenu">
+
+                    <!-- Before Login -->
+
+                    <a
+                        href="login.html"
+                        id="loginLink">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                    <!-- After Login -->
+
+                    <div
+                        class="logged-user"
+                        id="loggedUser"
+                        style="display:none;">
+
+                        <a
+                            href="profile.html"
+                            class="profile-link"
+                            aria-label="Profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </a>
+
+                        <button
+                            type="button"
+                            id="logoutBtn">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span>Logout</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= COLLECTION HERO ================= -->
+
+    <section class="collection-hero">
+
+        <div class="collection-hero-content">
+
+            <span class="collection-label">
+
+                Shri Gopal Vastra
+
+            </span>
+
+            <h1 id="collectionTitle">
+
+                Divine Collection
+
+            </h1>
+
+            <p id="collectionDescription">
+
+                Explore beautifully handcrafted dresses created
+                with devotion for Shri Laddu Gopal Ji.
+
+            </p>
+
+            <div class="hero-highlights">
+
+                <span>
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    1 Day Delivery
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-tags"></i>
+
+                    Affordable Rates
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-gem"></i>
+
+                    Premium Quality
+
+                </span>
+
+            </div>
+
+            <a
+                href="#productsSection"
+                class="collection-shop-btn">
+
+                Explore Products
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </div>
+
+        <div class="collection-hero-image">
+
+            <div class="collection-image-circle"></div>
+
+            <img
+                id="collectionImage"
+                src="images/hero/yellow.jpeg"
+                alt="Shri Laddu Gopal Ji Dress Collection">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+
+    <main
+        class="products-section"
+        id="productsSection">
+
+        <!-- Mobile controls -->
+
+        <div class="mobile-product-controls">
+
+            <button
+                type="button"
+                id="openFilterBtn"
+                class="mobile-filter-btn">
+
+                <i class="fa-solid fa-sliders"></i>
+
+                <span>Filters</span>
+
+            </button>
+
+            <button
+                type="button"
+                id="mobileSearchToggle"
+                class="mobile-search-toggle"
+                aria-label="Search products"
+                aria-expanded="false">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+            <select
+                id="mobileSortProducts"
+                aria-label="Sort products">
+
+                <option value="default">
+                    Default Sorting
+                </option>
+
+                <option value="low">
+                    Price: Low to High
+                </option>
+
+                <option value="high">
+                    Price: High to Low
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- Mobile search panel -->
+
+        <div
+            class="mobile-search-panel"
+            id="mobileSearchPanel">
+
+            <div class="product-search-wrapper">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="mobileProductSearch"
+                    placeholder="Search products..."
+                    autocomplete="off">
+
+            </div>
+
+        </div>
+
+
+        <div class="products-page-layout">
+
+            <!-- ================= SIDEBAR ================= -->
+
+            <aside
+                class="products-sidebar"
+                id="productsSidebar">
+
+                <div class="sidebar-mobile-header">
+
+                    <h3>Filters</h3>
+
+                    <button
+                        type="button"
+                        id="closeFilterBtn"
+                        aria-label="Close filters">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="sidebar-section">
+
+                    <h3>
+
+                        <i class="fa-solid fa-layer-group"></i>
+
+                        Browse Collections
+
+                    </h3>
+
+                    <button
+                        type="button"
+                        class="category-btn active"
+                        data-category="All">
+
+                        All Products
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="Festival">
+
+                        Festival Wear
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="Daily Wear">
+
+                        Daily Wear
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="Special">
+
+                        Special Collection
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="Designer">
+
+                        Designer Collection
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="Accessories">
+
+                        Accessories
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="category-btn"
+                        data-category="New Collection">
+
+                        New Collection
+
+                    </button>
+
+                </div>
+
+                <div class="sidebar-help">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <h3>Need Help?</h3>
+
+                    <p>
+                        Contact us for product and size information.
+                    </p>
+
+                    <a
+                        href="https://wa.me/919720528856"
+                        target="_blank">
+
+                        WhatsApp Us
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <div id="sidebarOverlay"></div>
+
+
+            <!-- ================= PRODUCTS AREA ================= -->
+
+            <section class="products-area">
+
+                <div class="products-heading-row">
+
+                    <div>
+
+                        <p class="products-small-title">
+
+                            Premium Divine Collection
+
+                        </p>
+
+                        <h2 id="productsHeading">
+
+                            All Products
+
+                        </h2>
+
+                        <p id="productCount">
+
+                            0 Products Found
+
+                        </p>
+
+                    </div>
+
+                    <div class="view-icons">
+
+                        <button
+                            type="button"
+                            class="view-btn active"
+                            data-columns="3"
+                            aria-label="Three column view">
+
+                            <i class="fa-solid fa-table-cells-large"></i>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="view-btn"
+                            data-columns="2"
+                            aria-label="Two column view">
+
+                            <i class="fa-solid fa-table-cells"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Desktop / laptop toolbar -->
+
+                <div class="products-toolbar">
+
+                    <div class="product-search-wrapper">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="search"
+                            id="productSearch"
+                            placeholder="Search products..."
+                            autocomplete="off">
+
+                    </div>
+
+                    <select id="mobileCategory">
+
+                        <option value="All">
+                            All Products
+                        </option>
+
+                        <option value="Festival">
+                            Festival Wear
+                        </option>
+
+                        <option value="Daily Wear">
+                            Daily Wear
+                        </option>
+
+                        <option value="Special">
+                            Special Collection
+                        </option>
+
+                        <option value="Designer">
+                            Designer Collection
+                        </option>
+
+                        <option value="Accessories">
+                            Accessories
+                        </option>
+
+                        <option value="New Collection">
+                            New Collection
+                        </option>
+
+                    </select>
+
+                    <select id="sortProducts">
+
+                        <option value="default">
+                            Default Sorting
+                        </option>
+
+                        <option value="low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="high">
+                            Price: High to Low
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Products Grid -->
+
+                <div
+                    class="products-grid"
+                    id="productsContainer">
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a
+        href="https://wa.me/919720528856?text=Namaste%2C%20mujhe%20Shri%20Gopal%20Vastra%20ke%20products%20ke%20baare%20mein%20jaankari%20chahiye."
+        class="whatsapp-float"
+        target="_blank"
+        aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ================= PREMIUM FOOTER ================= -->
+
+    <footer class="premium-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-about">
+                
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="images/logo/logo_p.png"
+                        alt="Shri Gopal Vastra"
+                    >
+
+                    <div>
+                        <span>Shri Gopal Vastra</span>
+                        <small> Designed with ❤️ for Devotees</small>
+                    </div>
+                </a>
+
+                <p>
+                    Premium handmade dresses and divine shringar
+                    products for Shri Laddu Gopal Ji, prepared with
+                    devotion, quality and care.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a
+                        href="https://wa.me/919720528856"
+                        target="_blank"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Collection</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Collections</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="products.html?category=Festival">
+                            Festival Wear
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="products.html?category=Daily%20Wear">
+                            Daily Wear
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="products.html?category=Designer">
+                            Designer Collection
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="products.html?category=Accessories">
+                            Accessories
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +91 9720528856
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Mathura, Uttar Pradesh
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    1 Day Delivery in Mathura & Vrindavan
+
+                </p>
+
+                <a
+                    href="https://wa.me/919720528856"
+                    target="_blank"
+                    class="footer-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Order on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Shri Gopal Vastra. All Rights Reserved.
+            </p>
+
+            <span>
+                Designed with ❤️ for Devotees
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <div id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="toast.js"></script>
+    <script src="auth.js"></script>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

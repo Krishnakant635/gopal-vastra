@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="signup.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="signup-container">
+
+        <div class="signup-box">
+
+            <h1>Create Account</h1>
+
+            <p>
+                Join Shri Gopal Vastra and start shopping.
+            </p>
+
+            <form id="signupForm">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                        type="text"
+                        id="signupName"
+                        placeholder="Full Name"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        placeholder="Email Address"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input
+                        type="tel"
+                        id="signupPhone"
+                        placeholder="10-digit Mobile Number"
+                        maxlength="10"
+                        pattern="[0-9]{10}"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="signupPassword"
+                        placeholder="Password"
+                        minlength="6"
+                        required>
+
+                    <i
+                        class="fa-solid fa-eye password-toggle"
+                        data-target="signupPassword">
+                    </i>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password"
+                        minlength="6"
+                        required>
+
+                    <i
+                        class="fa-solid fa-eye password-toggle"
+                        data-target="confirmPassword">
+                    </i>
+
+                </div>
+
+                <label class="terms">
+
+                    <input
+                        type="checkbox"
+                        id="acceptTerms"
+                        required>
+
+                    <span>
+                        I agree to the Terms and Privacy Policy.
+                    </span>
+
+                </label>
+
+                <button type="submit">
+
+                    Create Account
+
+                </button>
+
+                <p class="login-link">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="signup.js"></script>
+    <script src="auth.js"></script>
+    <script src="toast.js"></script>
+
+</body>
+
+</html>

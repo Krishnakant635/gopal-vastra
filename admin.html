@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Shri Gopal Vastra</title>
+    <link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="admin-header">
+
+    <h1>
+
+        <i class="fa-solid fa-gauge-high"></i>
+
+        Admin Dashboard
+
+    </h1>
+
+    <button type="button" id="adminLogoutBtn">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        <span>Logout</span>
+
+    </button>
+
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+    <div class="card">
+
+        <i class="fa-solid fa-box"></i>
+
+        <h2 id="totalProducts">0</h2>
+
+        <p>Total Products</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h2 id="totalUsers">0</h2>
+
+        <p>Total Users</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <h2 id="totalOrders">0</h2>
+
+        <p>Total Orders</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+        <h2 id="totalRevenue">₹0</h2>
+
+        <p>Total Revenue</p>
+
+    </div>
+
+</section>
+
+<!-- ================= RECENT ORDERS ================= -->
+
+<section class="table-section">
+
+    <h2>
+
+        Recent Orders
+
+    </h2>
+
+    <div class="admin-search">
+
+        <input
+            type="text"
+            id="orderSearch"
+            placeholder="Search order by ID or customer name">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Order ID</th>
+
+                <th>Customer</th>
+
+                <th>Total</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="ordersTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!-- ================= USERS ================= -->
+
+<section class="table-section">
+
+    <h2>
+
+        Registered Users
+
+    </h2>
+
+    <div class="admin-search">
+
+        <input
+            type="text"
+            id="userSearch"
+            placeholder="Search user by name, email or phone">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Email</th>
+
+                <th>Phone</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="usersTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!-- ================= STORAGE VIEWER ================= -->
+
+<section class="table-section">
+
+    <h2>
+
+        LocalStorage Viewer
+
+    </h2>
+
+    <div class="storage-buttons">
+
+        <button onclick="viewStorage('users')">
+            Users
+        </button>
+
+        <button onclick="viewStorage('orders')">
+            Orders
+        </button>
+
+        <button onclick="viewStorage('cart')">
+            Cart
+        </button>
+
+        <button onclick="viewStorage('wishlist')">
+            Wishlist
+        </button>
+
+        <button onclick="viewStorage('reviews')">
+            Reviews
+        </button>
+
+    </div>
+
+    <pre id="storageViewer">
+
+Click any button to view LocalStorage data.
+
+    </pre>
+
+</section>
+
+<script src="data.js"></script>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Login | Shri Gopal Vastra</title>
+<link rel="icon" type="image/png" href="images/logo/logo_p.png">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="login.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h1>Welcome Back 👋</h1>
+
+        <p>
+
+            Login to your account
+
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input type="email" id="loginEmail" placeholder="Email" required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input type="password" id="loginPassword" placeholder="Password" required>
+
+                <i class="fa-solid fa-eye" id="togglePassword">
+
+                </i>
+
+            </div>
+
+            <div class="options">
+
+                <label>
+
+                    <input
+                    type="checkbox"
+                    id="remember">
+
+                    Remember Me
+
+                </label>
+
+                <a href="#">
+
+                    Forgot Password?
+
+                </a>
+
+            </div>
+
+            <button type="submit">
+
+                Login
+
+            </button>
+
+            <p>
+
+                Don't have an account?
+
+                <a href="signup.html">
+
+                    Create Account
+
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+<script src="auth.js"></script>
+<script src="toast.js"></script>
+
+</body>
+
+</html>
